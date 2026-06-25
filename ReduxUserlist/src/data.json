@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Smith",
+      "salary": 550000,
+      "mail": "john.smith@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Emma Johnson",
+      "salary": 62000,
+      "mail": "emma.johnson@example.com"
+    },
+    {
+      "id": "4",
+      "name": "Olivia Davis",
+      "salary": 68000,
+      "mail": "olivia.davis@example.com"
+    },
+    {
+      "id": "5",
+      "name": "William Miller",
+      "salary": 59000,
+      "mail": "william.miller@example.com"
+    },
+    {
+      "id": "6",
+      "name": "Sophia Wilson",
+      "salary": 73000,
+      "mail": "sophia.wilson@example.com"
+    },
+    {
+      "id": "7",
+      "name": "James Moore",
+      "salary": 64000,
+      "mail": "james.moore@example.com"
+    },
+    {
+      "id": "8",
+      "name": "Isabella Taylor",
+      "salary": 76000,
+      "mail": "isabella.taylor@example.com"
+    },
+    {
+      "id": "9",
+      "name": "Benjamin Anderson",
+      "salary": 61000,
+      "mail": "benjamin.anderson@example.com"
+    },
+    {
+      "id": "10",
+      "name": "Mia Thomas",
+      "salary": 80000,
+      "mail": "mia.thomas@example.com"
+    },
+    {
+      "name": "Alik Achkarikson",
+      "salary": 123123,
+      "email": "asdsada@gmail.com",
+      "id": "D7m7zG1stDg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
