@@ -4,25 +4,29 @@
       "id": "1",
       "name": "John Smith",
       "salary": 550000,
-      "mail": "john.smith@example.com"
+      "mail": "john.smith@example.com",
+      "email": "ai@moracela.email"
     },
     {
       "id": "2",
       "name": "Emma Johnson",
       "salary": 62000,
-      "mail": "emma.johnson@example.com"
+      "mail": "emma.johnson@example.com",
+      "email": "ai@moracela.email"
     },
     {
       "id": "4",
       "name": "Olivia Davis",
       "salary": 68000,
-      "mail": "olivia.davis@example.com"
+      "mail": "olivia.davis@example.com",
+      "email": "ai@moracela.email"
     },
     {
       "id": "5",
       "name": "William Miller",
       "salary": 59000,
-      "mail": "william.miller@example.com"
+      "mail": "william.miller@example.com",
+      "email": "ai@moracela.email"
     },
     {
       "id": "6",
@@ -46,7 +50,8 @@
       "id": "9",
       "name": "Benjamin Anderson",
       "salary": 61000,
-      "mail": "benjamin.anderson@example.com"
+      "mail": "benjamin.anderson@example.com",
+      "email": "j@gmail.com"
     },
     {
       "id": "10",
@@ -59,6 +64,12 @@
       "salary": 123123,
       "email": "asdsada@gmail.com",
       "id": "D7m7zG1stDg"
+    },
+    {
+      "name": "Valod Ispiryanov",
+      "salary": 10,
+      "email": "valdochka@gmail.com",
+      "id": "s9Ked_BA2tw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
